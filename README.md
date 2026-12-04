@@ -1,41 +1,39 @@
 <div align="center">
 
-# Hi there, I'm Abhilash 👋
+# Hi, I'm Abhilash BL 👋
 
-### Exploring AI, machine learning, and natural language processing
+### AI Engineer | Python · Machine Learning · NLP
+
+I build practical AI applications using machine learning, natural language processing, and Python.
 
 </div>
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Core Skills
 
 <p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img alt="Machine Learning" src="https://img.shields.io/badge/Machine_Learning-2563EB?style=for-the-badge" />
-  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img alt="AI Engineering" src="https://img.shields.io/badge/AI_Engineering-2563EB?style=for-the-badge" />
+<img alt="Machine Learning" src="https://img.shields.io/badge/Machine_Learning-0A66C2?style=for-the-badge" />
+<img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+<img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 
 ---
 
-## 🧠 Areas of Interest
+## 🧠 Areas of Expertise
 
 - Artificial intelligence and machine learning
 - Natural language processing and speech technology
-- Clear, useful software built with Python
-
----
-
-## 📚 Currently Learning
-
-Strengthening my foundations in Python, machine learning, NLP, and version control through continued practice.
+- Developing Python-based AI applications
+- Building useful, user-focused software solutions
 
 ---
 
 <div align="center">
 
-*Thanks for visiting — always learning and improving.*
+*Designing intelligent applications with AI.*
 
 </div>
